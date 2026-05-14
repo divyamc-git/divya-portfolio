@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Divya M C</title>
+    <meta name="description" content="Photo gallery of academic and workshop events.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .gallery-section {
+            padding-top: calc(var(--nav-height) + 4rem);
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            cursor: pointer;
+            box-shadow: var(--glass-shadow);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(10, 37, 64, 0.9), transparent);
+            padding: 2rem 1rem 1rem;
+            color: var(--white);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h1 class="section-title">Academic & Event Gallery</h1>
+            
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item">
+                    <img src="assets/images/hero_bg.png" alt="Workshop Session">
+                    <div class="gallery-overlay">
+                        <h4>Python Workshop</h4>
+                        <p style="font-size: 0.8rem; opacity: 0.8;">Mentoring students on Python basics</p>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item">
+                    <img src="assets/images/hero_bg.png" alt="Conference Presentation">
+                    <div class="gallery-overlay">
+                        <h4>National Conference</h4>
+                        <p style="font-size: 0.8rem; opacity: 0.8;">Presenting research paper on EdTech</p>
+                    </div>
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item">
+                    <img src="assets/images/hero_bg.png" alt="Dance Performance">
+                    <div class="gallery-overlay">
+                        <h4>Cultural Event</h4>
+                        <p style="font-size: 0.8rem; opacity: 0.8;">Classical Dance Performance</p>
+                    </div>
+                </div>
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item">
+                    <img src="assets/images/hero_bg.png" alt="Student Interaction">
+                    <div class="gallery-overlay">
+                        <h4>Mentoring Session</h4>
+                        <p style="font-size: 0.8rem; opacity: 0.8;">Student Development Coordination</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

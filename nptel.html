@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NPTEL SPOC Activities | Divya M C</title>
+    <meta name="description" content="NPTEL Local Chapter activities and student enrollments.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding-top: calc(var(--nav-height) + 4rem);
+            text-align: center;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            margin-bottom: 4rem;
+        }
+        .stat-card {
+            text-align: center;
+            border-top: 4px solid var(--gold);
+        }
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .stat-label {
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+        .course-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        .course-list li {
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--glass-border);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        .course-list li:last-child {
+            border-bottom: none;
+        }
+        .course-list i {
+            color: var(--gold);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="section-title">NPTEL Local Chapter Activities</h1>
+            <p>Driving educational excellence as an Active Single Point of Contact (SPOC).</p>
+        </div>
+    </section>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            
+            <div class="stats-grid">
+                <div class="glass-card stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Active Enrollments</div>
+                </div>
+                <div class="glass-card stat-card">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Certifications</div>
+                </div>
+                <div class="glass-card stat-card">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Awareness Programs</div>
+                </div>
+            </div>
+
+            <div class="glass-card" style="margin-bottom: 3rem;">
+                <h2 style="color: var(--primary); margin-bottom: 1rem;">Recommended NPTEL Courses</h2>
+                <p style="color: var(--text-muted); margin-bottom: 2rem;">Curated list of high-value courses for computer science and AI students.</p>
+                <ul class="course-list">
+                    <li>
+                        <i class="fa-solid fa-star"></i>
+                        <div>
+                            <strong>Introduction to Machine Learning (IIT Madras)</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">A comprehensive 12-week course covering foundational algorithms.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-star"></i>
+                        <div>
+                            <strong>Data Science for Engineers (IIT Madras)</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Practical data analysis and statistical concepts using Python.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-star"></i>
+                        <div>
+                            <strong>The Joy of Computing using Python (IIT Ropar)</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">Excellent for beginners starting their programming journey.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="glass-card">
+                <h2 style="color: var(--primary); margin-bottom: 1rem;">Awareness Programs</h2>
+                <p>Regular orientation sessions are conducted at the beginning of each semester to introduce students to the benefits of MOOCs, how to register for NPTEL exams, and strategies for successfully completing certifications. We also host peer-mentoring groups to ensure high completion rates.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

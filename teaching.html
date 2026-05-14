@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teaching | Divya M C</title>
+    <meta name="description" content="Courses and teaching materials by Divya M C.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .teaching-header {
+            padding-top: calc(var(--nav-height) + 4rem);
+            text-align: center;
+        }
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .course-card {
+            border-left: 4px solid var(--accent);
+        }
+        .resource-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        .resource-list li {
+            margin-bottom: 0.5rem;
+        }
+        .resource-list a {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--secondary);
+        }
+        .resource-list a:hover {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Teaching Section -->
+    <section class="teaching-header">
+        <div class="container">
+            <h1 class="section-title">Teaching & Resources</h1>
+            <p>Course materials, lecture notes, and student resources for the subjects I teach.</p>
+        </div>
+    </section>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            <div class="course-grid">
+                <!-- Course 1 -->
+                <div class="glass-card course-card">
+                    <h3>Artificial Intelligence</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Undergraduate Course</p>
+                    <p>Introduction to fundamental concepts of AI, search algorithms, and machine learning basics.</p>
+                    <ul class="resource-list">
+                        <li><a href="#"><i class="fa-solid fa-file-pdf"></i> Syllabus</a></li>
+                        <li><a href="#"><i class="fa-solid fa-folder-open"></i> Lecture Notes</a></li>
+                        <li><a href="#"><i class="fa-solid fa-link"></i> Assignment Repository</a></li>
+                    </ul>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="glass-card course-card">
+                    <h3>Python Programming</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Core Subject</p>
+                    <p>Comprehensive guide to Python from basic syntax to advanced data structures.</p>
+                    <ul class="resource-list">
+                        <li><a href="#"><i class="fa-solid fa-file-pdf"></i> Course Outline</a></li>
+                        <li><a href="#"><i class="fa-solid fa-laptop-code"></i> Practical Lab Manual</a></li>
+                    </ul>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="glass-card course-card">
+                    <h3>Data Science Foundations</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Elective Course</p>
+                    <p>Data visualization, statistics, and introductory data analysis techniques.</p>
+                    <ul class="resource-list">
+                        <li><a href="#"><i class="fa-solid fa-file-pdf"></i> Reference Materials</a></li>
+                        <li><a href="#"><i class="fa-solid fa-database"></i> Dataset Links</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

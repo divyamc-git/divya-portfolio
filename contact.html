@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Divya M C</title>
+    <meta name="description" content="Get in touch with Divya M C.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-section {
+            padding-top: calc(var(--nav-height) + 4rem);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .contact-info-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(67, 132, 230, 0.1);
+            color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .contact-details h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        .contact-details p {
+            color: var(--text-muted);
+        }
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .form-group label {
+            font-weight: 500;
+            color: var(--primary);
+        }
+        .form-control {
+            padding: 1rem;
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            background: var(--white);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+        .form-control:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(67, 132, 230, 0.2);
+        }
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+        .map-container {
+            margin-top: 4rem;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--glass-shadow);
+            height: 400px;
+            background: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+        }
+        @media screen and (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <h1 class="section-title">Get In Touch</h1>
+            
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div>
+                    <div class="glass-card">
+                        <h2>Contact Information</h2>
+                        <p style="margin-bottom: 2rem; color: var(--text-muted);">Feel free to reach out for academic collaborations, mentorship, or any queries.</p>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-details">
+                                <h3>Location</h3>
+                                <p>SAFI Institute of Advanced Study (Autonomous),<br>Vazhayur, Kerala, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info-card">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p><a href="mailto:divyamc@siasindia.org" style="color: var(--text-muted);">divyamc@siasindia.org</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="contact-icon"><i class="fa-solid fa-globe"></i></div>
+                            <div class="contact-details">
+                                <h3>Social Media</h3>
+                                <div style="display: flex; gap: 1rem; margin-top: 0.5rem;">
+                                    <a href="#" style="font-size: 1.5rem; color: var(--primary);"><i class="fa-brands fa-linkedin"></i></a>
+                                    <a href="#" style="font-size: 1.5rem; color: var(--primary);"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div>
+                    <form class="glass-card contact-form" action="mailto:divyamc@siasindia.org" method="post" enctype="text/plain">
+                        <h2>Send a Message</h2>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Google Maps Placeholder -->
+            <div class="map-container">
+                <div style="text-align: center;">
+                    <i class="fa-solid fa-map-location-dot" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Google Maps Integration</h3>
+                    <p>SAFI Institute of Advanced Study</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Divya M C</h3>
+                    <p>Assistant Professor, Dept. of Computer Science and Artificial Intelligence</p>
+                    <p>SAFI Institute of Advanced Study (Autonomous), Vazhayur</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

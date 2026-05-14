@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dance Club | Divya M C</title>
+    <meta name="description" content="Activities and student achievements of the Dance Club.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding-top: calc(var(--nav-height) + 4rem);
+            text-align: center;
+        }
+        .club-activities {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .activity-card {
+            border-top: 4px solid var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="section-title">Dance Club Convenor</h1>
+            <p>Fostering artistic expression and teamwork among students.</p>
+        </div>
+    </section>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            
+            <div class="glass-card" style="margin-bottom: 3rem;">
+                <h2 style="color: var(--primary); margin-bottom: 1rem;">Club Mission</h2>
+                <p>As the Convenor of the Dance Club, my goal is to provide a vibrant platform for students to showcase their talents, relieve academic stress, and learn the value of collaboration and discipline through the art of dance.</p>
+            </div>
+
+            <h2 class="section-title" style="margin-bottom: 2rem;">Club Activities & Coordination</h2>
+            <div class="club-activities">
+                <div class="glass-card activity-card">
+                    <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-calendar-check" style="color: var(--accent);"></i> Annual Event Choreography</h3>
+                    <p>Organizing auditions, forming dance troupes, and choreographing group performances for major institutional events and festivals.</p>
+                </div>
+                <div class="glass-card activity-card">
+                    <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-users" style="color: var(--accent);"></i> Inter-College Competitions</h3>
+                    <p>Training and guiding student teams to represent the institution at state-level and national-level inter-college cultural competitions.</p>
+                </div>
+                <div class="glass-card activity-card">
+                    <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-music" style="color: var(--accent);"></i> Weekend Practice Sessions</h3>
+                    <p>Facilitating regular practice sessions to help beginners learn basics and allow advanced dancers to refine their skills.</p>
+                </div>
+            </div>
+
+            <div class="glass-card" style="margin-top: 4rem;">
+                <h2 style="color: var(--primary); margin-bottom: 1rem;">Student Achievements</h2>
+                <ul style="line-height: 1.8; padding-left: 1.5rem;">
+                    <li><strong>1st Place (Group Dance):</strong> State-level Inter-College Fest 2025.</li>
+                    <li><strong>Best Choreography Award:</strong> Regional Arts Festival 2024.</li>
+                    <li>Successfully hosted the inter-departmental dance competition "Rhythm 2024" with over 150 participants.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

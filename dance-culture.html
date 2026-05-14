@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dance & Culture | Divya M C</title>
+    <meta name="description" content="Classical dance profile, performances, and cultural contributions.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding-top: calc(var(--nav-height) + 4rem);
+            text-align: center;
+        }
+        .dance-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 4rem;
+        }
+        .dance-image {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--glass-shadow);
+            border: 4px solid var(--gold);
+        }
+        .awards-list {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+        .awards-list li {
+            padding: 1rem;
+            background: var(--white);
+            border: 1px solid var(--glass-border);
+            border-left: 4px solid var(--gold);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+        @media screen and (max-width: 768px) {
+            .dance-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="section-title">Classical Dance & Culture</h1>
+            <p>Exploring the rhythm of life through traditional Indian classical dance.</p>
+        </div>
+    </section>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            
+            <div class="dance-grid">
+                <div>
+                    <img src="assets/images/hero_bg.png" alt="Classical Dance Performance" class="dance-image">
+                </div>
+                <div class="glass-card">
+                    <h2 style="color: var(--primary); margin-bottom: 1.5rem;">Artistic Journey</h2>
+                    <p style="margin-bottom: 1rem;">Beyond the world of algorithms and data, I find my balance in the intricate expressions and rhythmic footwork of Indian Classical Dance. Training in this ancient art form has profoundly shaped my discipline, focus, and creative approach to problem-solving.</p>
+                    <p>I have been performing and training for several years, participating in various cultural festivals and institutional events, bringing the elegance of tradition to modern academic spaces.</p>
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <h2 style="color: var(--primary);">Performances & Recognitions</h2>
+                <ul class="awards-list">
+                    <li>
+                        <i class="fa-solid fa-award" style="color: var(--gold); font-size: 1.5rem; margin-top: 0.2rem;"></i>
+                        <div>
+                            <strong>First Prize in Classical Dance (Inter-College Fest)</strong>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Awarded for exceptional solo performance showcasing technical mastery and expressive storytelling.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-masks-theater" style="color: var(--gold); font-size: 1.5rem; margin-top: 0.2rem;"></i>
+                        <div>
+                            <strong>Lead Performer at SAFI Institute Cultural Fest 2025</strong>
+                            <p style="color: var(--text-muted); font-size: 0.9rem;">Choreographed and performed a traditional piece inaugurating the annual cultural festival.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

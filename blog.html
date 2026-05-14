@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Divya M C</title>
+    <meta name="description" content="Technology and education blog by Divya M C.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .blog-header {
+            padding-top: calc(var(--nav-height) + 4rem);
+            text-align: center;
+        }
+        .search-container {
+            max-width: 600px;
+            margin: 2rem auto;
+            position: relative;
+        }
+        .search-container input {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            padding-right: 3rem;
+            border-radius: 50px;
+            border: 1px solid var(--glass-border);
+            background: var(--white);
+            box-shadow: var(--glass-shadow);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            outline: none;
+            transition: var(--transition);
+        }
+        .search-container input:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(67, 132, 230, 0.2);
+        }
+        .search-container i {
+            position: absolute;
+            right: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .blog-card {
+            transition: var(--transition);
+        }
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+        .categories {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        .category-tag {
+            padding: 0.5rem 1rem;
+            background: rgba(67, 132, 230, 0.1);
+            color: var(--accent);
+            border-radius: 50px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+        }
+        .category-tag:hover, .category-tag.active {
+            background: var(--accent);
+            color: var(--white);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Blog Header Section -->
+    <section class="blog-header">
+        <div class="container">
+            <h1 class="section-title">Insights & Articles</h1>
+            <p>Thoughts on Artificial Intelligence, Data Science, Python, and Educational Technology.</p>
+            
+            <div class="search-container">
+                <input type="text" id="blog-search" placeholder="Search articles...">
+                <i class="fa-solid fa-search"></i>
+            </div>
+            
+            <div class="categories">
+                <button class="category-tag active">All</button>
+                <button class="category-tag">Python Programming</button>
+                <button class="category-tag">Artificial Intelligence</button>
+                <button class="category-tag">Machine Learning</button>
+                <button class="category-tag">Data Science</button>
+                <button class="category-tag">Student Tips</button>
+                <button class="category-tag">Research Guidance</button>
+                <button class="category-tag">NPTEL Insights</button>
+                <button class="category-tag">Art and Culture</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid Section -->
+    <section style="padding-top: 0;">
+        <div class="container">
+            <div class="blog-grid" id="blog-grid">
+                <!-- Blog posts will be rendered here via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Divya M C</h3>
+                    <p>Assistant Professor, Dept. of Computer Science and Artificial Intelligence</p>
+                    <p>SAFI Institute of Advanced Study (Autonomous), Vazhayur</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:divyamc@siasindia.org"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog-data.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | Divya M C</title>
+    <meta name="description" content="Academic and cultural achievements, awards, and certifications.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding-top: calc(var(--nav-height) + 4rem);
+            text-align: center;
+        }
+        .achievement-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .achievement-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            padding: 1.5rem;
+            background: var(--white);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+            transition: var(--transition);
+        }
+        .achievement-item:hover {
+            transform: translateX(10px);
+            border-color: var(--gold);
+        }
+        .achievement-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="section-title">Achievements & Awards</h1>
+            <p>A continuous pursuit of excellence in academics, leadership, and culture.</p>
+        </div>
+    </section>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            
+            <div class="glass-card" style="margin-bottom: 3rem;">
+                <h2 style="color: var(--primary); margin-bottom: 2rem;">Academic & Professional Awards</h2>
+                <ul class="achievement-list">
+                    <li class="achievement-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-trophy"></i></div>
+                        <div>
+                            <h3 style="margin-bottom: 0.5rem;">Best Teacher Award</h3>
+                            <p style="color: var(--text-muted);">Recognized for outstanding contribution to student development and innovative teaching methodologies.</p>
+                        </div>
+                    </li>
+                    <li class="achievement-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-medal"></i></div>
+                        <div>
+                            <h3 style="margin-bottom: 0.5rem;">Top Performing NPTEL SPOC</h3>
+                            <p style="color: var(--text-muted);">Awarded by NPTEL for driving maximum student enrollments and successful course completions.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="glass-card" style="margin-bottom: 3rem;">
+                <h2 style="color: var(--primary); margin-bottom: 2rem;">Cultural Achievements</h2>
+                <ul class="achievement-list">
+                    <li class="achievement-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-masks-theater"></i></div>
+                        <div>
+                            <h3 style="margin-bottom: 0.5rem;">First Prize, Classical Dance</h3>
+                            <p style="color: var(--text-muted);">Secured top honors at the State Level Inter-University Cultural Festival.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="glass-card">
+                <h2 style="color: var(--primary); margin-bottom: 2rem;">Certifications</h2>
+                <ul class="achievement-list">
+                    <li class="achievement-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <div>
+                            <h3 style="margin-bottom: 0.5rem;">NPTEL Certification in Machine Learning</h3>
+                            <p style="color: var(--text-muted);">Completed with Elite Status.</p>
+                        </div>
+                    </li>
+                    <li class="achievement-item">
+                        <div class="achievement-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <div>
+                            <h3 style="margin-bottom: 0.5rem;">Advanced Python Programming Certification</h3>
+                            <p style="color: var(--text-muted);">Professional certification emphasizing data structures and algorithms.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

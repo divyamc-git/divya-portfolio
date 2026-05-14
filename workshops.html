@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshops | Divya M C</title>
+    <meta name="description" content="Workshops, seminars, and events by Divya M C.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .workshops-section {
+            padding-top: calc(var(--nav-height) + 4rem);
+        }
+        .event-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .event-card {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+        .event-date {
+            min-width: 100px;
+            text-align: center;
+            background: rgba(67, 132, 230, 0.1);
+            color: var(--accent);
+            padding: 1rem;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+        .event-details h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        @media screen and (max-width: 768px) {
+            .event-card {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Workshops Section -->
+    <section class="workshops-section">
+        <div class="container">
+            <h1 class="section-title">Workshops & Events</h1>
+            
+            <div class="glass-card">
+                <h2>Workshops Conducted</h2>
+                <div class="event-list" style="margin-top: 2rem;">
+                    <div class="event-card">
+                        <div class="event-date">Oct 2025</div>
+                        <div class="event-details">
+                            <h3>Hands-on Python for Data Science</h3>
+                            <p>Conducted a 2-day workshop for undergraduate students focusing on Pandas, NumPy, and basic data visualization using Matplotlib.</p>
+                        </div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">May 2024</div>
+                        <div class="event-details">
+                            <h3>Introduction to Machine Learning Models</h3>
+                            <p>An introductory session on building and evaluating standard ML models using Scikit-Learn.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card" style="margin-top: 3rem;">
+                <h2>Seminars & FDPs Attended</h2>
+                <ul style="margin-top: 1rem; padding-left: 1.5rem; line-height: 1.8;">
+                    <li>Faculty Development Program on "Recent Trends in AI", National Institute of Technology (2025).</li>
+                    <li>National Seminar on Data Analytics and its Applications (2024).</li>
+                    <li>Workshop on Advanced Pedagogy and Educational Technology Tools (2023).</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

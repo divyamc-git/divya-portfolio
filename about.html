@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Divya M C</title>
+    <meta name="description" content="Learn more about Divya M C, Assistant Professor in Computer Science and Artificial Intelligence.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-section {
+            padding-top: calc(var(--nav-height) + 4rem);
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        .about-image {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: var(--glass-shadow);
+        }
+        .about-content h2 {
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+        .about-content p {
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            font-size: 1.1rem;
+        }
+        .roles-list {
+            list-style: none;
+            margin-top: 2rem;
+        }
+        .roles-list li {
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+        .roles-list i {
+            color: var(--accent);
+            font-size: 1.2rem;
+        }
+        .qualifications {
+            margin-top: 4rem;
+        }
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--accent);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+            border-radius: 2px;
+        }
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: var(--white);
+            border: 4px solid var(--accent);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        .left { left: 0; }
+        .right { left: 50%; }
+        .right::after { left: -10px; }
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: var(--white);
+            position: relative;
+            border-radius: 15px;
+            box-shadow: var(--glass-shadow);
+            border: 1px solid var(--glass-border);
+        }
+        @media screen and (max-width: 768px) {
+            .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .timeline::after { left: 31px; }
+            .timeline-item { width: 100%; padding-left: 70px; padding-right: 25px; }
+            .timeline-item::after { left: 21px; }
+            .left::after, .right::after { left: 21px; }
+            .right { left: 0%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div>
+                    <img src="assets/images/profile_photo.png" alt="Divya M C" class="about-image">
+                </div>
+                <div class="about-content">
+                    <h2>Divya M C</h2>
+                    <p>I am an Assistant Professor in the Department of Computer Science and Artificial Intelligence at SAFI Institute of Advanced Study (Autonomous), Vazhayur. With a profound passion for technology and education, I strive to bridge the gap between theoretical knowledge and practical applications.</p>
+                    <p>My academic interests primarily revolve around Artificial Intelligence, Machine Learning, Python Programming, Data Science, and Educational Technology. I am dedicated to fostering a learning environment that encourages innovation, critical thinking, and holistic development.</p>
+                    
+                    <h3>Professional & Extracurricular Roles</h3>
+                    <ul class="roles-list">
+                        <li><i class="fa-solid fa-chalkboard-user"></i> Assistant Professor, Computer Science & AI</li>
+                        <li><i class="fa-solid fa-users-viewfinder"></i> Mentor and Student Development Coordinator</li>
+                        <li><i class="fa-solid fa-laptop-code"></i> NPTEL Local Chapter Active SPOC</li>
+                        <li><i class="fa-solid fa-people-group"></i> Dance Club Convenor</li>
+                        <li><i class="fa-solid fa-masks-theater"></i> Classical Dancer</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Qualifications Timeline -->
+            <div class="qualifications">
+                <h2 class="section-title">Academic Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h3>Master of Computer Applications (MCA)</h3>
+                            <p>Specialization in Data Science and AI.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h3>Bachelor of Computer Applications (BCA)</h3>
+                            <p>Foundation in computer programming and software development.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h3>Certifications</h3>
+                            <p>Various certifications in Python, Machine Learning, and Educational Technology.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Divya M C</h3>
+                    <p>Assistant Professor, Dept. of Computer Science and Artificial Intelligence</p>
+                    <p>SAFI Institute of Advanced Study (Autonomous), Vazhayur</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="mailto:divyamc@siasindia.org"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

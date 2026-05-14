@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research | Divya M C</title>
+    <meta name="description" content="Research publications and projects by Divya M C.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .research-section {
+            padding-top: calc(var(--nav-height) + 4rem);
+        }
+        .publication-item {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        .publication-item:last-child {
+            border-bottom: none;
+        }
+        .publication-title {
+            font-size: 1.2rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .publication-meta {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .publication-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .research-interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 3rem;
+        }
+        .interest-tag {
+            background: var(--white);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> Divya<span>.</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="#">Academics <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="teaching.html">Teaching</a>
+                        <a href="research.html">Research</a>
+                        <a href="workshops.html">Workshops</a>
+                        <a href="achievements.html">Achievements</a>
+                    </div>
+                </li>
+                <li class="dropdown">
+                    <a href="#">Activities <i class="fa-solid fa-chevron-down" style="font-size: 0.8rem;"></i></a>
+                    <div class="dropdown-content">
+                        <a href="nptel.html">NPTEL SPOC</a>
+                        <a href="dance-culture.html">Dance & Culture</a>
+                        <a href="dance-club.html">Dance Club</a>
+                    </div>
+                </li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Research Section -->
+    <section class="research-section">
+        <div class="container">
+            <h1 class="section-title">Research & Publications</h1>
+            
+            <div class="glass-card" style="margin-bottom: 3rem;">
+                <h2>Research Interests</h2>
+                <div class="research-interests" style="margin-top: 1rem;">
+                    <span class="interest-tag">Artificial Intelligence</span>
+                    <span class="interest-tag">Machine Learning</span>
+                    <span class="interest-tag">Data Mining</span>
+                    <span class="interest-tag">Educational Technology</span>
+                </div>
+            </div>
+
+            <div class="glass-card">
+                <h2>Recent Publications</h2>
+                <div style="margin-top: 2rem;">
+                    <!-- Publication 1 -->
+                    <div class="publication-item">
+                        <div class="publication-title">Predictive Modeling for Student Performance using Machine Learning</div>
+                        <div class="publication-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 2025</span>
+                            <span><i class="fa-solid fa-book-open"></i> International Journal of Computer Science</span>
+                        </div>
+                        <p>An exploration of how machine learning algorithms can be utilized to predict and enhance student academic performance based on historical data.</p>
+                        <a href="#" class="btn btn-outline" style="padding: 0.4rem 1rem; margin-top: 1rem; font-size: 0.9rem;">View PDF</a>
+                    </div>
+
+                    <!-- Publication 2 -->
+                    <div class="publication-item">
+                        <div class="publication-title">Integrating AI Tools in Modern Educational Pedagogy</div>
+                        <div class="publication-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 2024</span>
+                            <span><i class="fa-solid fa-users"></i> National Conference on EdTech Innovations</span>
+                        </div>
+                        <p>A study on the effective integration of AI-assisted learning tools in traditional classroom environments.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none;">
+                <p>&copy; 2026 Divya M C. All Rights Reserved. | Email: divyamc@siasindia.org</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
